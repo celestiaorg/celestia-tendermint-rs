@@ -1,5 +1,5 @@
-> [!NOTE]  
-> Celestia specific fork of Tendermint used in [Lumina](https://github.com/eigerco/lumina). Used sparsely, we aim to get rid of it in the future.
+> [!WARNING]  
+> Deprecated and unmaintained. [Lumina](https://github.com/celestiaorg/lumina) has used upstream [tendermint-rs](https://github.com/informalsystems/tendermint-rs) since celestia-types 0.9; use `tendermint` / `tendermint-proto` >= 0.40 instead.
 
 # celestia-tendermint-rs
 
